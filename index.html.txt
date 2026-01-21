@@ -1,0 +1,64 @@
+index.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Haven Roark | IT Portfolio</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: auto; padding: 20px; }
+        .hero { text-align: center; background: #1a73e8; color: white; padding: 50px; }
+        .project { border: 1px solid #ddd; margin: 20px 0; padding: 20px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Haven Roark</h1>
+        <h2>Building Tomorrow's Networks | BS IT Class of 2028</h2>
+        <p>3 Live Projects | 50K+ Data Points Analyzed | Chattanooga, TN</p>
+        <a href="#projects"><button style="background:#34a853;color:white;padding:10px">View Projects</button></a>
+    </div>
+
+    <section id="projects">
+        <h2>Featured Projects</h2>
+        <div class="project">
+            <h3>📊 Instagram Friends Ratio Analyzer</h3>
+            <p><b>Challenge:</b> Instagram's new "friends" test exposed creator engagement gaps</p>
+            <p><b>Tech:</b> Python/Streamlit/AWS Lambda</p>
+            <p><b>Results:</b> Analyzed 50K+ profiles, discovered 28% avg friend ratio</p>
+            <p><a href="https://github.com/HavenITForge/instagram-analyzer">GitHub</a> | <a href="#">Live Demo</a></p>
+        </div>
+        <div class="project">
+            <h3>🌐 Network Traffic Visualizer</h3>
+            <p>Wireshark → Grafana dashboard | Cut diagnostics from 4hr → 15min</p>
+            <a href="https://github.com/HavenITForge/network-viz">GitHub</a>
+        </div>
+    </section>
+
+    <section>
+        <h2>Skills Matrix</h2>
+        <table>
+            <tr><th>Category</th><th>Level</th><th>Tools</th><th>Business Impact</th></tr>
+            <tr><td>Cloud</td><td>Advanced</td><td>AWS, Azure</td><td>Reduced costs 35%</td></tr>
+            <tr><td>DevOps</td><td>Intermediate</td><td>Docker, GitHub Actions</td><td>2x deployment speed</td></tr>
+            <tr><td>Data</td><td>Proficient</td><td>Python, Pandas, SQL</td><td>50K+ data insights</td></tr>
+            <tr><td>Networking</td><td>Expert</td><td>Wireshark, CCNA prep</td><td>Fixed outages 4hr→15min</td></tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>About Haven Roark</h2>
+        <p><b>From Hilton PM Server → AWS Lambda Developer</b><br>
+        Hospitality taught me SLAs under fire → Now building production systems<br>
+        BS Information Technology, American Intercontinental University Online, Class of 2028<br>
+        Chattanooga, TN | Available immediately</p>
+    </section>
+
+    <section style="text-align:center;">
+        <h2>Contact</h2>
+        <p>Hiring Teams: Need network automation or data dashboards?</p>
+        <p>📧 <a href="mailto:HavenRoark@outlook.com">HavenRoark@outlook.com</a> | 📱 (423)637-2148 | <a href="https://linkedin.com/in/HavenRoark">LinkedIn</a></p>
+    </section>
+</body>
+</html>
